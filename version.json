@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "download_url": "https://github.com/e-d850/KaksOS-Updates/releases/download/v1.1.0/KaksOS_Setup.exe",
+  "telegram_url": "https://t.me/KaksOS_Official",
+  "sha256": "d64b585a7187203694176e6d8bc21ea26512227525b86237816a37bff729721b",
+  "size_mb": 74.2,
+  "notes": [
+    "تقليص حجم المثبّت وتسريع إقلاع النظام بشكل ملحوظ",
+    "إضافة نظام التحديث التلقائي مع التحقق الأمني SHA-256",
+    "تطوير تحويل PDF إلى Word بدعم أفضل للغة العربية"
+  ]
+}
